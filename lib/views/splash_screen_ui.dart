@@ -87,7 +87,7 @@ class _SplashScreenUiState extends State<SplashScreenUi> {
                       ),
                     ),
                     Text(
-                      '6952D10001 กัญกังวาล มินแก้ว',
+                      '6952D10002 สุฑามาต เสาว์ชัย',
                       style: GoogleFonts.kanit(
                         fontSize: 13,
                         fontWeight: FontWeight.w500,
